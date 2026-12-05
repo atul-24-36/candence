@@ -1,0 +1,6 @@
+{
+  "name": "Cadence — Audio-Reactive Lyric Visualizer",
+  "description": "Full-screen dark-mode audio-reactive lyric visualizer with real-time Web Audio frequency analysis, kinetic typography, three visual themes, and Tap-to-Sync LRC authoring.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
